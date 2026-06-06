@@ -1,0 +1,31 @@
+Package: survSampleSize
+Title: Sample Size Calculator for Survival Endpoint Clinical Trials
+Version: 0.1.0
+Authors@R: 
+    person("huai", "jiang",
+           email = "13661928191@163.com",
+           role = c("aut", "cre"))
+Description: A Shiny application for sample size and power calculation
+    under general conditions for clinical trials with survival endpoints.
+    Implements the weighted log-rank method of Lu (2021)
+    <doi:10.1002/pst.2069> supporting non-proportional hazards, delayed
+    treatment effects, unequal allocation and dropout, as well as the
+    classic method of Freedman (1982) <doi:10.1002/sim.4780010204> via
+    the 'powerSurvEpi' package. Results are presented interactively with
+    survival curves and event-prediction timelines.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Imports:
+    shiny
+Suggests:
+    lrstat,
+    powerSurvEpi,
+    DT,
+    ggplot2,
+    bslib,
+    plotly,
+    knitr,
+    rmarkdown
+VignetteBuilder: knitr
+Config/roxygen2/version: 8.0.0
