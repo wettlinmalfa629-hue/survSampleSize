@@ -34,7 +34,7 @@ Or install the development version:
 
 ```r
 # install.packages("remotes")
-remotes::install_github("<your-account>/survSampleSize")
+remotes::install_github("wettlinmalfa629-hue/survSampleSize")
 ```
 
 The interactive app relies on several packages declared in `Suggests`.
